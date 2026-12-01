@@ -1,23 +1,23 @@
-# FALLINGFORYOU // LYRIC CODE
+# DYINGFORYOU // LYRIC CODE
 
-**A reusable CRT code-editor lyric visualizer engine in vanilla JavaScript and CSS, configured for "fallingforyou" by The 1975.**
+**A reusable CRT code-editor lyric visualizer engine in vanilla JavaScript and CSS, configured for "Dying For You" by Charli XCX.**
 
 Built by [ryo-builds](https://github.com/ryo-builds) · **Live Demo:** [ryo-builds.github.io/fallingforyou](https://ryo-builds.github.io/fallingforyou/)
 
 ```text
-  fallingforyou.js *   your_coat.ts   smoke.css   between_the_lines.md
+  dyingforyou.js *   river.ts   smile.css   the_end.md
   --------------------------------------------------------------------
-   1  /** fallingforyou.js · the 1975 // ryo-builds */
-   2  import { you } from "./your_coat";
-   3  // TODO: say it before the song ends
-   4 > if ( i.read === "between_the_lines" ) return again;█
+   1  /** dyingforyou.js · charli xcx // ryo-builds */
+   2  import { you } from "./the_end";
+   3  // TODO: keep going, even right at the end
+   4 > if ( i.was === "dying_for" ) return you;█
                       +-----------------------------+
-                      | abc  again           string |
-                      | f    again_again         fn |
-                      | <>   about_you          var |
+                      | abc  dying           string |
+                      | f    dying_for_you       fn |
+                      | <>   the_end            var |
                       +-----------------------------+
   --------------------------------------------------------------------
-  * 94 bpm   0 replies   Ln 4, Col 52   fallingforyou.js · ryo-builds
+  * 120 bpm   1 wound   Ln 4, Col 42   dyingforyou.js · ryo-builds
 ```
 
 ---
@@ -72,7 +72,7 @@ Open the live deployment in any modern browser:
 
 **[https://ryo-builds.github.io/fallingforyou/](https://ryo-builds.github.io/fallingforyou/)**
 
-Click or press any key at the `$ node fallingforyou.js` prompt to boot the CRT sequence. To run with synced sound, drag and drop your own `.mp3` clip anywhere onto the browser window before or during playback.
+Click or press any key at the `$ node dyingforyou.js` prompt to boot the CRT sequence. To run with synced sound, drag and drop your own `.mp3` clip anywhere onto the browser window before or during playback.
 
 ### 2. Run Locally
 
@@ -81,19 +81,19 @@ git clone https://github.com/ryo-builds/fallingforyou.git
 cd fallingforyou
 ```
 
-Open `songs/fallingforyou/index.html` (or the root `index.html`) directly in your browser — no local server is required for visual playback or local `file://` audio:
+Open `songs/dyingforyou/index.html` (or the root `index.html`) directly in your browser — no local server is required for visual playback or local `file://` audio:
 
 ```powershell
 # Windows PowerShell
-Start-Process .\songs\fallingforyou\index.html
+Start-Process .\songs\dyingforyou\index.html
 ```
 
 ```bash
 # macOS
-open songs/fallingforyou/index.html
+open songs/dyingforyou/index.html
 
 # Linux
-xdg-open songs/fallingforyou/index.html
+xdg-open songs/dyingforyou/index.html
 ```
 
 ---
@@ -102,9 +102,9 @@ xdg-open songs/fallingforyou/index.html
 
 Copyrighted audio files (`*.mp3`, `*.wav`, `*.m4a`, `*.flac`, `*.ogg`, `*.aac`) are intentionally excluded from this repository via `.gitignore`.
 
-To run **fallingforyou** with synchronized audio, supply your own legally obtained `35.8s` audio clip (`1:52.4` to `2:28.2` of *"fallingforyou"* by The 1975) using either method:
+To run **Dying For You** with synchronized audio, supply your own legally obtained clip of *"Dying For You"* by Charli XCX, starting at the line "I'm losing gallons of blood", using either method:
 
-1. **Local file placement:** Save the clip as `songs/fallingforyou/audio.mp3` and open `songs/fallingforyou/index.html`.
+1. **Local file placement:** Save the clip as `songs/dyingforyou/audio.mp3` and open `songs/dyingforyou/index.html`.
 2. **Live drag-and-drop:** Drag any `.mp3`, `.wav`, `.m4a`, or `.ogg` file directly onto the open browser tab at any point.
 
 ---
@@ -132,7 +132,7 @@ fallingforyou/
 │   ├── lyric-code.css              # 3D CRT, editor syntax theme, glitch/glow keyframes, keyboard
 │   └── lyric-code.js               # LRC-to-JS transpiler, typo planner, camera rig, Web Audio sync
 ├── songs/
-│   └── fallingforyou/
+│   └── dyingforyou/
 │       └── index.html              # Declarative window.SONG config, beat map, ending script, LRC
 ├── .gitignore                      # Excludes copyrighted audio formats and OS/editor clutter
 └── LICENSE                         # MIT License
