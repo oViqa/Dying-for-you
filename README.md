@@ -2,7 +2,7 @@
 
 **A reusable CRT code-editor lyric visualizer engine in vanilla JavaScript and CSS, configured for "Dying For You" by Charli XCX.**
 
-Built by [ryo-builds](https://github.com/ryo-builds) · **Live Demo:** [ryo-builds.github.io/fallingforyou](https://ryo-builds.github.io/fallingforyou/)
+Built by [ryo-builds](https://github.com/ryo-builds) · Song config by [oViqa](https://github.com/oViqa) · Original project: [ryo-builds/fallingforyou](https://github.com/ryo-builds/fallingforyou)
 
 ```text
   dyingforyou.js *   river.ts   smile.css   the_end.md
@@ -68,17 +68,17 @@ flowchart LR
 
 ### 1. Run Online (Visual Clock Mode + Drag-and-Drop Audio)
 
-Open the live deployment in any modern browser:
+Once GitHub Pages is turned on for this repo (Settings → Pages → Deploy from branch `main`, folder `/root`), open it in any modern browser:
 
-**[https://ryo-builds.github.io/fallingforyou/](https://ryo-builds.github.io/fallingforyou/)**
+**[https://oviqa.github.io/Dying-for-you/](https://oviqa.github.io/Dying-for-you/)**
 
-Click or press any key at the `$ node dyingforyou.js` prompt to boot the CRT sequence. To run with synced sound, drag and drop your own `.mp3` clip anywhere onto the browser window before or during playback.
+Click or press any key at the `$ node dyingforyou.js` prompt to boot the CRT sequence. To run with synced sound, drag and drop your own `.mp3` of the song anywhere onto the browser window before or during playback.
 
 ### 2. Run Locally
 
 ```bash
-git clone https://github.com/ryo-builds/fallingforyou.git
-cd fallingforyou
+git clone https://github.com/oViqa/Dying-for-you.git
+cd Dying-for-you
 ```
 
 Open `songs/dyingforyou/index.html` (or the root `index.html`) directly in your browser — no local server is required for visual playback or local `file://` audio:
@@ -102,7 +102,7 @@ xdg-open songs/dyingforyou/index.html
 
 Copyrighted audio files (`*.mp3`, `*.wav`, `*.m4a`, `*.flac`, `*.ogg`, `*.aac`) are intentionally excluded from this repository via `.gitignore`.
 
-To run **Dying For You** with synchronized audio, supply your own legally obtained clip of *"Dying For You"* by Charli XCX, starting at the line "I'm losing gallons of blood", using either method:
+To run **Dying For You** with synchronized audio, supply your own legally obtained copy of the full song *"Dying For You"* by Charli XCX (2:55) using either method:
 
 1. **Local file placement:** Save the clip as `songs/dyingforyou/audio.mp3` and open `songs/dyingforyou/index.html`.
 2. **Live drag-and-drop:** Drag any `.mp3`, `.wav`, `.m4a`, or `.ogg` file directly onto the open browser tab at any point.
@@ -116,7 +116,7 @@ To run **Dying For You** with synchronized audio, supply your own legally obtain
 | `Click` / `Any Key` | Dismiss initial terminal gate and trigger CRT boot sequence |
 | `Space` | Pause or resume audio and typing timeline |
 | `Left Arrow` / `Right Arrow` | Seek backward or forward by `5` seconds |
-| `R` | Restart from the `-4.3s` silent CRT lead-in |
+| `R` | Restart from the beginning of the song |
 | `F` | Toggle browser fullscreen |
 | `Drag & Drop Audio File` | Attach local audio on the fly and sync to current timestamp |
 | `?t=12` *(URL query)* | Jump immediately to `0:12` (skips CRT boot animation) |
@@ -126,7 +126,7 @@ To run **Dying For You** with synchronized audio, supply your own legally obtain
 ## Project Structure & Adding Songs
 
 ```text
-fallingforyou/
+Dying-for-you/
 ├── index.html                      # Root entry redirect (forwards query/hash to active song)
 ├── engine/
 │   ├── lyric-code.css              # 3D CRT, editor syntax theme, glitch/glow keyframes, keyboard
